@@ -11,5 +11,5 @@ int f(int *p)
 {
 	if(*p>4)
 	return 0;
-	return  *p+f(++p); 
+	return  *p+f(++p);
 }
